@@ -25,16 +25,16 @@ I turn product ideas into software people can use. Over the last 5+ years, I’v
 
 ### Full-stack products
 
-- [MojoSim eSIM platform](https://prathmesh.world/work/mojosim) — built with Next.js, Node.js, and PostgreSQL, with customer, staff, and admin areas; a custom CMS; Stripe payments; and Airalo provider integration.
-- [Thrila travel-planning PWA](https://prathmesh.world/work/thrila) — designed and developed across an Angular frontend and Java backend, with traveler discovery/planning and host experiences.
-- [Cuelist theatre collaboration platform](https://prathmesh.world/work/cuelist) — full-stack Vue and Node.js product for scripts, cues, annotations, and production collaboration, including Notes List synchronization.
+- [eSIM Platform](https://prathmesh.world/work/esim-platform) — Full-stack work across customer interfaces, payments, content and provider integration.
+- [Travel Planning PWA](https://prathmesh.world/work/travel-planning-pwa) — Angular and Java development for discovery, trip planning and a dedicated host workspace.
+- [Theater Collaboration Platform](https://prathmesh.world/work/theater-collaboration-platform) — Vue and Node.js development for scripts, cues, annotations and production collaboration.
 
 ### Applied AI and automation
 
-- [AI Research Agent](https://prathmesh.world/work/blog-research-agent) — gathers research from blogs, YouTube, and X, then structures findings and content ideas for planning.
-- [AI Video Manager](https://prathmesh.world/work/video-manager) — coordinates video intake, transcription, and platform-ready content through reusable automation steps.
+- [AI Content Research Workflow](https://prathmesh.world/work/ai-content-research-workflow) — Collects and organizes source material for content planning.
+- [Video Transcription Workflow](https://prathmesh.world/work/video-transcription-workflow) — Connects video intake, transcription and content preparation.
 - [Lead & Booking Workflow](https://prathmesh.world/work/lead-booking) — connects lead forms, bookings, CRM records, and team notifications with duplicate-aware routing.
-- [Netram](https://prathmesh.world/work/netram) — computer-vision and video-analytics work using object tracking and WebSocket events.
+- [Computer Vision & Object Tracking](https://prathmesh.world/work/computer-vision-tracking) — Uses object tracking and WebSocket events to support video review.
 
 [Explore more work](https://prathmesh.world) across product engineering, integrations, AI, and automation.
 
